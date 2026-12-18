@@ -20,18 +20,28 @@
   - **Testing & Tools:** Mockito, Jest, Pytest, Postman, Swagger, Agile (Kanban, Scrum), Jira
 
 - 💼 Experience:
-  - **AI Engineer – Yottasecure Inc. (Jan 2026 – Present)**  
-    Building a role-aware RAG Agentic AI cybersecurity chatbot with Python, AWS Bedrock & LangGraph (32+ action tools), optimized OpenSearch VDB indexing for 1M+ vulnerability records via 7 serverless Lambda pipelines with EventBridge & staged S3 (deployed as IaC with AWS CDK in TypeScript) saving $30K/yr, and cut agent hallucinations by 95% through DeepEval benchmarking of tool selection & retrieval quality.
-  - **Software Engineer Intern – Reva.AI (May 2025 – Aug 2025)**  
-    Cut streaming API latency by 1.2s across 10+ AI services (FastAPI & LangChain) via reusable async logging decorators streaming usage & billing events to New Relic, improved long-running AI workflow reliability by 98% with 59 Temporal activities (Spring Boot), and saved $5K/yr centralizing multi-tenant configs from 20+ Kubernetes clusters into DynamoDB via 13 AWS Lambdas exposed through API Gateway.
-  - **Frontend Engineer Intern – RabbitLoader (Sep 2023 – Dec 2023)**  
-    Migrated a core micro-frontend from React 14 to React 18 and optimized Webpack bundling, cutting page-render latency by 6s and memory usage by 270 MB while preventing production regressions, and built search features (advanced filters, infinite scroll, lazy loading) plus Node.js mock APIs for automated E2E testing, reducing QA cycles by 30%.
-  - **Backend Engineer Intern – Cambridge Technology (May 2023 – Jul 2023)**  
-    Built a Spring Boot report management system processing 100K+/weekly records (stored in Amazon S3, notified via RabbitMQ) with client-designated PHI safeguards, and reduced recommendation-pipeline costs by $20K/yr via Java Kafka workflows routing minimum-necessary patient data to ML systems.
+  - **AI Engineer – Yottasecure Inc. (Jan 2026 – Present)**
+    - Building a multi-tenant **RAG**-powered **AI** cybersecurity SaaS from zero to production, consolidating vulnerability data across sources for **2** customers
+    - Owned the chatbot module end to end, building a **LangGraph**, **FastAPI** (Python), and **AWS Bedrock** multi-agent **HITL** system with **7+ sub-agents** and **32+ action tools** to triage and root-cause vulnerabilities in plain English
+    - Saved **$30K/yr** by optimizing **OpenSearch** (Vector DB) indexing for **1M+** vulnerability records, building near real-time serverless pipelines using **Lambda**, **EventBridge**, **S3**, **Aurora PostgreSQL** that ingest customer-specific scanner data
+    - Defined the entire platform as **IaC** using **TypeScript**, AWS **CDK**, and **CloudFormation**, automating AWS infrastructure deployments
+    - Reducing agent hallucinations by **95%** through **DeepEval** benchmarking and optimization of tool selection and retrieval quality
+  - **Software Engineer – Reva.ai (Jun 2023 – Aug 2024)**
+    - Automated tenant-level billing for AI services by processing **30K+** events/month via AWS **EventBridge** and **Lambda** using custom **Python** decorators across **20+** **FastAPI** and **LangChain** powered APIs and idempotent **DynamoDB** writes
+    - Improved reliability of long-running **AI** and policy workflows by **98%** by orchestrating **59 Temporal** activities in **Spring Boot** with exponential-backoff retries, and non-retryable error classification
+    - Saved **$5K/yr** and eliminated **30GB** of redundant data by building an internal **CMDB** that centralizes multi-tenant configs from **20+** **Kubernetes** clusters into **DynamoDB**, served through **13** Python **Lambdas** on **API Gateway** with cursor-based pagination
+    - Caught regressions before release at **95%** code coverage by writing **JUnit** and **Mockito** tests for **Spring Boot** services
+  - **Software Engineer – Peddle Digitals (May 2022 – May 2023)**
+    - *Client: Cambridge Technology*
+      - Delivered real-time decryption of encrypted healthcare transaction IDs across a multi-region pipeline, scaling to **20** concurrent consumers, by architecting batched **Kafka** listeners in **Spring Boot** with CyberArk-managed secrets
+      - Powered ML-driven personalized discounts and medication recommendations, processing **100K+** transaction IDs weekly, by building **ETL** workflows that enrich **PostgreSQL** patient records and route them to **Amazon S3** across **3** customer segments
+    - *Client: RabbitLoader*
+      - Migrated a core micro-frontend from **React 14** to **React 18** and optimized **Webpack** bundling, reducing page-rendering latency by **6s** and memory usage by **270 MB** while resolving legacy defects and preventing production regressions
+      - Built key search capabilities, including advanced filters, infinite scrolling, and lazy loading, and developed **Node.js** mock APIs for automated **E2E** testing, reducing QA cycles by **30%**
 
 - 📧 Email: **chandrakantkonetius@gmail.com**  
 - 💼 LinkedIn: [linkedin.com/in/chandrakant-koneti](https://www.linkedin.com/in/chandrakant-koneti/)  
-- 🌐 Portfolio: [ckoneti-portfolio.vercel.app](https://ckoneti-portfolio.vercel.app/)
+- 🌐 Portfolio: [ckoneti.com](https://ckoneti.com/)
 
 # 💻 Languages and Tools
 
