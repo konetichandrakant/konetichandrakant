@@ -9,8 +9,7 @@
   <img src="https://komarev.com/ghpvc/?username=konetichandrakant&label=Profile%20views&color=0e75b6&style=flat" alt="konetichandrakant" />
 </p>
 
-- 🌱 I recently graduated with a **Master’s in Computer Science** at **North Carolina State University** *(May 2026 Grad)*.  
-- 🎓 Bachelor of Technology in **Information Technology** from **IIEST, Shibpur, India** *(Nov 2020 – May 2024)*.
+- 🌱 I recently graduated with a **Master’s in Computer Science** at **North Carolina State University**.
 
 - 🚀 Skills:
   - **Programming:** Java, Python, JavaScript, TypeScript, C++, HTML, CSS, SQL
